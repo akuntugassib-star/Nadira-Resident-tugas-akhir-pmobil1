@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <!-- Spacer Atas -->
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="40dp" />
+
+        <!-- LOGO RUMAH UNGU -->
+        <!-- Menggunakan ic_home yang sudah dibuat, di-tint jadi ungu -->
+        <ImageView
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/ic_home"
+            app:tint="@color/purple_primary" />
+
+        <!-- JUDUL APLIKASI -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nadira\nResident"
+            android:textAlignment="center"
+            android:textColor="@color/purple_dark"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp"/>
+
+        <!-- SUBTITLE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Manajemen Pembayaran\ndan Monitoring Tagihan Kos"
+            android:textAlignment="center"
+            android:textColor="@color/grey_text"
+            android:textSize="14sp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="32dp"/>
+
+        <!-- INPUT USERNAME -->
+        <!-- Menggunakan LinearLayout horizontal untuk menaruh Ikon + EditText dalam satu kotak border -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_input_field"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_person"
+                app:tint="@color/grey_text" />
+
+            <EditText
+                android:id="@+id/etUsername"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@null"
+                android:hint="Username"
+                android:textSize="14sp"
+                android:paddingStart="12dp"
+                android:inputType="text"
+                android:maxLines="1"/>
+        </LinearLayout>
+
+        <!-- INPUT PASSWORD -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_input_field"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:layout_marginTop="16dp">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_lock"
+                app:tint="@color/grey_text" />
+
+            <EditText
+                android:id="@+id/etPassword"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@null"
+                android:hint="Password"
+                android:textSize="14sp"
+                android:paddingStart="12dp"
+                android:inputType="textPassword"
+                android:maxLines="1"/>
+
+            <!-- Ikon Mata (Visibility) -->
+            <ImageView
+                android:id="@+id/btnShowPassword"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_visibility_off"
+                app:tint="@color/grey_text" />
+        </LinearLayout>
+
+        <!-- TOMBOL LOGIN -->
+        <!-- Menggunakan AppCompatButton agar background custom tidak tertimpa warna default tema -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnLogin"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Login"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:background="@drawable/bg_button_primary"
+            android:layout_marginTop="24dp"/>
+
+        <!-- LUPA PASSWORD -->
+        <TextView
+            android:id="@+id/tvForgotPassword"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lupa Password?"
+            android:textColor="@color/purple_primary"
+            android:textSize="14sp"
+            android:layout_marginTop="16dp"
+            android:padding="8dp"/>
+
+        <!-- ILUSTRASI BAWAH (Placeholder) -->
+        <!-- Karena kita belum punya gambar PNG ilustrasi gedung, kita pakai ImageView kosong dulu -->
+        <!-- Nanti Anda bisa ganti src nya dengan gambar ilustrasi kos Anda sendiri -->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginTop="32dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_home"
+            app:tint="@color/purple_light"
+            android:alpha="0.5"/>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_screen">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/purple_primary"
+        android:fitsSystemWindows="true"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:minHeight="56dp">
+
+        <ImageView
+            android:id="@+id/btnMenu"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_menu"
+            app:tint="@color/white" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="16dp"
+            android:text="Laporan"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/btnNotif"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_notification"
+            app:tint="@color/white" />
+    </LinearLayout>
+
+    <!-- Tab Ringkasan / Detail -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:background="@drawable/bg_card"
+        android:orientation="horizontal"
+        android:padding="4dp">
+
+        <TextView
+            android:id="@+id/tabRingkasan"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_tab_active"
+            android:gravity="center"
+            android:text="Ringkasan"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tabDetail"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_tab_inactive"
+            android:gravity="center"
+            android:text="Detail"
+            android:textColor="@color/grey_text"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="16dp">
+
+            <!-- Kartu Total Pembayaran -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="16dp">
+
+                <ImageView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="@drawable/bg_icon_purple"
+                    android:padding="10dp"
+                    android:src="@drawable/ic_chart"
+                    app:tint="@color/purple_primary" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Total Pembayaran"
+                        android:textColor="@color/grey_text"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/tvTotalPembayaran"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Rp 0"
+                        android:textColor="@color/text_dark"
+                        android:textSize="22sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvKeteranganBulan"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="(Semua waktu)"
+                        android:textColor="@color/grey_text"
+                        android:textSize="11sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Kartu Diagram + Legenda -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:background="@drawable/bg_card"
+                android:orientation="horizontal"
+                android:padding="20dp"
+                android:gravity="center_vertical">
+
+                <!-- Diagram Donat Sederhana (lingkaran berwarna) -->
+                <FrameLayout
+                    android:layout_width="120dp"
+                    android:layout_height="120dp">
+
+                    <View
+                        android:id="@+id/donutLuar"
+                        android:layout_width="120dp"
+                        android:layout_height="120dp"
+                        android:background="@drawable/bg_avatar_circle"
+                        android:backgroundTint="@color/status_lunas" />
+
+                    <View
+                        android:layout_width="70dp"
+                        android:layout_height="70dp"
+                        android:layout_gravity="center"
+                        android:background="@drawable/bg_avatar_circle"
+                        android:backgroundTint="@color/white" />
+                </FrameLayout>
+
+                <!-- Legenda -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="20dp"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+                        <View android:layout_width="12dp" android:layout_height="12dp"
+                            android:background="@drawable/dot_green" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:layout_marginStart="8dp" android:text="Lunas"
+                            android:textColor="@color/text_dark" android:textSize="13sp" />
+                        <TextView android:id="@+id/tvLegLunas" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:layout_marginStart="16dp"
+                            android:text="0" android:textColor="@color/text_dark"
+                            android:textSize="13sp" android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+                        <View android:layout_width="12dp" android:layout_height="12dp"
+                            android:background="@drawable/dot_orange" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:layout_marginStart="8dp" android:text="Belum Bayar"
+                            android:textColor="@color/text_dark" android:textSize="13sp" />
+                        <TextView android:id="@+id/tvLegBelum" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:layout_marginStart="16dp"
+                            android:text="0" android:textColor="@color/text_dark"
+                            android:textSize="13sp" android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+                        <View android:layout_width="12dp" android:layout_height="12dp"
+                            android:background="@drawable/dot_red" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:layout_marginStart="8dp" android:text="Terlambat"
+                            android:textColor="@color/text_dark" android:textSize="13sp" />
+                        <TextView android:id="@+id/tvLegTerlambat" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:layout_marginStart="16dp"
+                            android:text="0" android:textColor="@color/text_dark"
+                            android:textSize="13sp" android:textStyle="bold" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Tombol Export PDF -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnExport"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/bg_button_primary"
+                android:text="Export PDF"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom Navigation Manual -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@color/white"
+        android:elevation="8dp"
+        android:orientation="horizontal">
+
+        <LinearLayout android:id="@+id/tabBeranda" android:layout_width="0dp"
+            android:layout_height="match_parent" android:layout_weight="1"
+            android:gravity="center" android:orientation="vertical">
+            <ImageView android:id="@+id/iconBeranda" android:layout_width="24dp"
+                android:layout_height="24dp" android:src="@drawable/ic_home"
+                app:tint="@color/grey_text" />
+            <TextView android:id="@+id/labelBeranda" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="Beranda"
+                android:textColor="@color/grey_text" android:textSize="10sp" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/tabPenghuni" android:layout_width="0dp"
+            android:layout_height="match_parent" android:layout_weight="1"
+            android:gravity="center" android:orientation="vertical">
+            <ImageView android:id="@+id/iconPenghuni" android:layout_width="24dp"
+                android:layout_height="24dp" android:src="@drawable/ic_people"
+                app:tint="@color/grey_text" />
+            <TextView android:id="@+id/labelPenghuni" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="Penghuni"
+                android:textColor="@color/grey_text" android:textSize="10sp" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/tabPembayaran" android:layout_width="0dp"
+            android:layout_height="match_parent" android:layout_weight="1"
+            android:gravity="center" android:orientation="vertical">
+            <ImageView android:id="@+id/iconPembayaran" android:layout_width="24dp"
+                android:layout_height="24dp" android:src="@drawable/ic_payment"
+                app:tint="@color/grey_text" />
+            <TextView android:id="@+id/labelPembayaran" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="Pembayaran"
+                android:textColor="@color/grey_text" android:textSize="10sp" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/tabLaporan" android:layout_width="0dp"
+            android:layout_height="match_parent" android:layout_weight="1"
+            android:gravity="center" android:orientation="vertical">
+            <ImageView android:id="@+id/iconLaporan" android:layout_width="24dp"
+                android:layout_height="24dp" android:src="@drawable/ic_report"
+                app:tint="@color/purple_primary" />
+            <TextView android:id="@+id/labelLaporan" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="Laporan"
+                android:textColor="@color/purple_primary" android:textSize="10sp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

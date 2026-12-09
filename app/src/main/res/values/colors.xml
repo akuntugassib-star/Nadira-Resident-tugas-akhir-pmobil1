@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warna Utama Aplikasi -->
+    <color name="purple_primary">#5E35B1</color> <!-- Ungu Tua Header -->
+    <color name="purple_dark">#4527A0</color>
+    <color name="purple_light">#EDE7F6</color> <!-- Background Card Ungu Muda -->
+    <color name="purple_accent">#7E57C2</color>
+
+    <!-- Warna Status -->
+    <color name="status_lunas">#4CAF50</color> <!-- Hijau -->
+    <color name="status_belum">#FF9800</color> <!-- Orange -->
+    <color name="status_terlambat">#F44336</color> <!-- Merah -->
+
+    <!-- Warna Dasar -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="grey_text">#757575</color>
+    <color name="bg_screen">#F5F5F5</color> <!-- Abu-abu sangat muda untuk background layar -->
+
+    <!-- Warna Tambahan UI -->
+    <color name="input_border">#E0E0E0</color>
+    <color name="icon_tint">#5E35B1</color>
+    <!-- Tambahan untuk Dashboard -->
+    <color name="red_light">#FDECEA</color>
+    <color name="green_light">#E8F5E9</color>
+    <color name="orange_light">#FFF3E0</color>
+    <color name="text_dark">#212121</color>
+    <color name="blue_light">#E3F2FD</color>
+    <color name="status_info">#1976D2</color>
+</resources>
